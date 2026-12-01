@@ -28,7 +28,7 @@ jobs:
 
       - name: Install Android build tools
         run: |
-          sdkmanager --install "platforms;android-37" "build-tools;36.0.0" "ndk;29.0.14206865" "cmake;3.31.6"
+          sdkmanager --install "platforms;android-36" "build-tools;36.0.0" "ndk;29.0.14206865" "cmake;3.31.6"
 
       - name: Set up Python
         uses: actions/setup-python@v5
