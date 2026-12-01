@@ -25,13 +25,13 @@ val keystoreProperties = rootProject.file("keystore.properties").takeIf { it.isF
 android {
     namespace = "com.kira3.ametrine"
     compileSdk {
-        version = release(37)
+        version = release(36)
     }
 
     defaultConfig {
         applicationId = "com.kira3.ametrine"
         minSdk = 29
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
