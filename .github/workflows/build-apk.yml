@@ -38,6 +38,9 @@ jobs:
       - name: Prepare ARMSX2 core and patches
         run: bash scripts/setup-armsx2.sh
 
+      - name: Make Gradle wrapper executable
+        run: chmod +x ./gradlew
+
       - name: Build debug APK
         run: ./gradlew --no-daemon --stacktrace :app:assembleDebug
 
